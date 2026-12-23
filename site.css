@@ -399,7 +399,7 @@ nav a,nav button{gap:.54em;min-height:42px;white-space:nowrap;transition:color .
   .game-card :is(h2,h3) {font-size: 22px}
   .game-play {font-size: 14px}
 }
-@media (max-width: 960px) {
+@media (max-width: 1023px) {
   .lineup-filters button {display:none}
   .lineup-picker {display:flex;position:relative}
   .lineup-picker select {
@@ -559,4 +559,44 @@ summary:focus-visible {outline:3px solid var(--pop);outline-offset:3px;border-ra
  .lineup-picker svg:first-child {left:8px}
  .guide-link svg {display:none}
  .shelf-note {font-size:11.5px}
+}
+
+/* The two editions share the same gallery and an explicit language link. */
+.language-switch,.language-switch a[hreflang] {display:flex;align-items:center}
+.language-switch a[hreflang] {min-height:42px;gap:.42em;font-weight:700;white-space:nowrap}
+.language-switch a[hreflang] svg {color:var(--pop);transform:none;width:1.25em;height:1.25em}
+.language-switch a[hreflang]:hover {color:var(--pop)}
+.subhead .language-switch {gap:clamp(16px,2vw,32px);font-size:14px}
+.sr {position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+.listing {display:block;font-size:12px;color:#536888;line-height:1.5;margin:.25em 0 .5em;font-weight:600;letter-spacing:.01em}
+.locale-note {clear:both;margin:-8px 0 20px;color:#52637d;line-height:1.45;font-size:14px}
+html[lang=en] :is(.game-card p,.genre-title p,.discovery p,.dialog-inner,.access div) {line-height:1.55;letter-spacing:.002em}
+html[lang=en] .game-card p {font-size:clamp(15px,1.12vw,17px)}
+html[lang=en] .genre-title p {max-width:44em}
+html[lang=en] .dialog-inner p+p {margin-top:12px}
+html[lang=en] .access div {max-width:58em}
+html[lang=en] .lineup-filters button {white-space:nowrap}
+html[lang=en] .lineup-bar h2 span {letter-spacing:0}
+@media (min-width:811px) and (max-width:1050px), (max-width:460px) {
+ .guide-open .long {display:none}
+}
+@media (max-width:740px) {
+ .subhead .language-switch {font-size:13px}
+ .locale-note {font-size:13px;margin:-4px 0 18px}
+}
+@media (max-width:460px) {
+ .subhead .logo {width:clamp(110px,37vw,162px)}
+ .subhead .language-switch {gap:12px}
+ .subhead a+a,.subhead .language-switch a[hreflang] {gap:4px;font-size:12px}
+ html[lang=en] .lineup-bar h2 span {font-size:12px}
+}
+@media (max-width:400px) {
+ html[lang=en] .lineup-bar h2 {row-gap:6px}
+ html[lang=en] .lineup-bar h2 span {white-space:normal;max-width:123px;text-wrap:balance}
+ html[lang=en] .lineup-picker select {padding-inline:29px 22px;font-size:12px}
+}
+@media (max-width:355px) {
+ .subhead .language-switch {gap:9px}
+ .subhead a+a svg {display:none}
+ html[lang=en] .lineup-bar h2 span {font-size:11px;max-width:103px}
 }

@@ -27,7 +27,10 @@
     for (const button of buttons) {
       button.setAttribute('aria-pressed', String(button.dataset.genre === genre));
     }
-    status.textContent = select.selectedOptions[0].text + '、' + count + '作品を表示';
+    const label = select.selectedOptions[0].text;
+    status.textContent = document.documentElement.lang === 'en'
+      ? label + ', ' + count + (count === 1 ? ' game' : ' games')
+      : label + '、' + count + '作品を表示';
   }
 
   for (const button of buttons) {
