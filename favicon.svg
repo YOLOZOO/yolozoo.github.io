@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<rect width="64" height="64" rx="16" fill="#1262ed"/>
+<g fill="#fff" transform="translate(3 0) skewX(-5)">
+ <path d="M20 11C7 11 7 35 20 35S33 11 20 11ZM44 11C31 11 31 35 44 35S57 11 44 11Z"/>
+ <path d="M14 44C12 41 15 38 18 40Q32 49 46 40C49 38 52 41 50 44C43 57 21 57 14 44Z"/>
+</g>
+<g fill="#101e38" transform="translate(4 0) skewX(-5)">
+ <path d="M21 17C15 17 15 29 21 29S27 17 21 17ZM45 17C39 17 39 29 45 29S51 17 45 17Z"/>
+</g>
+</svg>
