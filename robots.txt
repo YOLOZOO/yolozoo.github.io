@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yolozoo.github.io/sitemap.xml
+Sitemap: https://games.4roz.com/sitemap.xml
