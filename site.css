@@ -60,11 +60,12 @@ html:has(dialog[open]){overflow:hidden}
 .t-camp{grid-area:camp}
 .t-komorebi{grid-area:komorebi}
 .t-bubble{grid-area:bubble}
+.t-kokura{grid-area:kokura}
 .mosaic{grid-template-areas:
 "railway hillside hillside bellpost bellpost gem aura aura"
-"reversi hillside hillside bellpost bellpost vacuum aura aura"
-"moon moon brand brand brand brand room croquette"
-"moon moon brand brand brand brand district camp"
+"reversi hillside hillside moon moon vacuum aura aura"
+"kokura kokura brand brand brand brand room croquette"
+"kokura kokura brand brand brand brand district camp"
 "claw claw elevator boat boat snow snow komorebi"
 "claw claw wholesale boat boat snow snow bubble"}
 @media(max-width:810px){
@@ -73,6 +74,7 @@ html:has(dialog[open]){overflow:hidden}
 "hillside hillside railway"
 "brand brand brand"
 "brand brand brand"
+"kokura kokura kokura"
 "moon bellpost bellpost"
 "claw bellpost bellpost"
 "bubble gem vacuum"}
@@ -170,7 +172,7 @@ nav a,nav button{gap:.54em;min-height:42px;white-space:nowrap;transition:color .
   grid-template-columns:repeat(3,minmax(0,1fr));
   --pad:clamp(8px,2.2vw,16px);
   --row:calc((100vw - 2 * var(--pad) - 2 * var(--gap)) * .1875);
-  grid-template-rows:repeat(2,var(--row)) min-content min-content repeat(3,var(--row));
+  grid-template-rows:repeat(2,var(--row)) min-content min-content calc(var(--row) * 2.2) repeat(3,var(--row));
   aspect-ratio:auto;
  }
  .tile{border-radius:clamp(8px,2.5vw,16px)}
